@@ -1,0 +1,41 @@
+# Baseline citation counts and OpenAlex work IDs for each publication (keyed by filename without .md).
+# Live counts are automatically refreshed client-side via OpenAlex API in assets/js/citations.js.
+2024-pub:
+  openalex_id: W4392929800
+  citations: 2
+2025-pub:
+  openalex_id: W4414198362
+  citations: 433
+2025-pub2:
+  openalex_id: W4417092509
+  citations: 55
+2025-pub3:
+  openalex_id: W4416526510
+  citations: 7
+2026-pub:
+  openalex_id: W7127154787
+  citations: 43
+2026-pub2:
+  openalex_id: W7134966977
+  citations: 32
+2026-pub3:
+  openalex_id: W7151821469
+  citations: 85
+2026-pub4:
+  openalex_id: W7163560333
+  citations: 1
+2026-pub5:
+  openalex_id: W7213890474
+  citations: 3
+2026-pub6:
+  openalex_id: W7214680592
+  citations: 3
+2026-pub7:
+  openalex_id: W7221566221
+  citations: 1
+2026-pub8:
+  openalex_id: W7250384421
+  citations: 1
+2026-pub9:
+  openalex_id: W7225700038
+  citations: 2
