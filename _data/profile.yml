@@ -44,20 +44,14 @@ portrait_caption: >-
 education:
 - name: Brown University
   logo: /assets/images/badges/brown_icon.png
-  position: >- 
-    Department of Computer Science <br/s>
-    Master's Student
+  position: Master's Student in Computer Science
+  date: Aug. 2025 - May. 2027
+    
   date: Aug. 2025 - present
 - name: University of Maryland, College Park
   logo: /assets/images/badges/UMD_icon.png
   position: B.S. in Computer Science and Mathematics
   date: Aug. 2021 - May. 2025
-
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
 
 awards:
 - name: 🏆 NeurIPS 2026 CLEA Workshop Best Paper Runner-Up Award
