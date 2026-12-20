@@ -85,35 +85,24 @@ html body #navbar-year.pub-year-nav.nav-pills a.nav-link.active:focus {
     color: #4E3629;
 }
 
-.pub-cover-wrapper {
-    position: relative;
-    display: block;
-}
-
-.pub-cover-wrapper img,
-.pub-cover-wrapper svg {
-    display: block;
-}
-
 .citation-bubble {
-    position: absolute;
-    top: 6px;
-    right: 6px;
-    z-index: 2;
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    padding: 2px 8px;
+    margin-left: 0.35rem;
+    padding: 1px 7px;
+    vertical-align: middle;
+    position: relative;
+    top: -1px;
     border-radius: 999px;
-    background-color: rgba(78, 54, 41, 0.88);
+    background-color: #4E3629;
     color: #fff !important;
-    border: 1px solid rgba(255, 255, 255, 0.32);
-    box-shadow: 0 2px 6px rgba(78, 54, 41, 0.28);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(78, 54, 41, 0.15);
+    box-shadow: 0 1px 3px rgba(78, 54, 41, 0.18);
     font-size: 0.72rem;
     font-weight: 700;
-    line-height: 1.35;
+    line-height: 1.4;
+    white-space: nowrap;
     font-variant-numeric: tabular-nums;
     text-decoration: none !important;
     transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
@@ -124,7 +113,7 @@ html body #navbar-year.pub-year-nav.nav-pills a.nav-link.active:focus {
     background-color: #3a281f;
     color: #fff !important;
     transform: translateY(-1px);
-    box-shadow: 0 3px 8px rgba(78, 54, 41, 0.36);
+    box-shadow: 0 2px 5px rgba(78, 54, 41, 0.28);
 }
 
 .citation-bubble-icon {
@@ -134,15 +123,6 @@ html body #navbar-year.pub-year-nav.nav-pills a.nav-link.active:focus {
 
 .citation-bubble-hidden {
     display: none;
-}
-
-.citation-bubble-mobile {
-    top: 12px;
-    right: 14px;
-}
-
-.pub-mobile-title {
-    padding-right: 4.25rem;
 }
 
 .abstract-body {
