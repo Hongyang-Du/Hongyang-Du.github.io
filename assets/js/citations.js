@@ -1,6 +1,6 @@
 (function () {
-    var CACHE_KEY = 'openalex_citations_v1';
-    var CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 hours
+    var CACHE_KEY = 'openalex_citations_v2';
+    var CACHE_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours (daily)
 
     function readCache() {
         try {
@@ -27,14 +27,25 @@
         }
     }
 
-    function updateBubble(el, count, workId) {
-        if (typeof count !== 'number' || isNaN(count)) return;
+    function getBaseCount(el) {
+        var raw = (el.getAttribute('data-base-citations') || '').trim();
+        if (!raw) return null;
+        var n = parseInt(raw, 10);
+        return isNaN(n) ? null : n;
+    }
+
+    function updateBubble(el, liveCount, workId) {
+        if (typeof liveCount !== 'number' || isNaN(liveCount)) return;
+        var baseCount = getBaseCount(el);
+        // Monotonic non-decreasing: never drop below the baseline in _data/citations.yml
+        var finalCount = baseCount !== null ? Math.max(baseCount, liveCount) : liveCount;
+
         var countEl = el.querySelector('.citation-bubble-count');
         if (countEl) {
-            countEl.textContent = count.toLocaleString();
+            countEl.textContent = finalCount.toLocaleString();
         }
         el.classList.remove('citation-bubble-hidden');
-        var label = count === 1 ? '1 citation (OpenAlex)' : count.toLocaleString() + ' citations (OpenAlex)';
+        var label = finalCount === 1 ? '1 citation' : finalCount.toLocaleString() + ' citations';
         el.setAttribute('title', label);
         el.setAttribute('aria-label', label);
         if (workId) {

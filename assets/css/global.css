@@ -85,15 +85,25 @@ html body #navbar-year.pub-year-nav.nav-pills a.nav-link.active:focus {
     color: #4E3629;
 }
 
+.pub-title-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.pub-title-row h5 {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
 .citation-bubble {
+    flex: 0 0 auto;
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    margin-left: 0.35rem;
-    padding: 1px 7px;
-    vertical-align: middle;
-    position: relative;
-    top: -1px;
+    margin-top: 2px;
+    padding: 1px 8px;
     border-radius: 999px;
     background-color: #4E3629;
     color: #fff !important;
